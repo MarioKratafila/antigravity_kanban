@@ -1,0 +1,64 @@
+.card {
+  background-color: var(--color-bg-card);
+  border-radius: var(--border-radius-md);
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  position: relative;
+  transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+  cursor: grab;
+  list-style: none;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.card.dragging {
+  opacity: 0.5;
+  box-shadow: var(--shadow-hover);
+  cursor: grabbing;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-dark-navy);
+  margin-right: 8px;
+  word-break: break-word;
+}
+
+.deleteBtn {
+  color: var(--color-gray-text);
+  padding: 4px;
+  border-radius: var(--border-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: all var(--transition-fast);
+}
+
+.card:hover .deleteBtn {
+  opacity: 1;
+}
+
+.deleteBtn:hover {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.details {
+  font-size: 0.875rem;
+  color: var(--color-gray-text);
+  line-height: 1.4;
+  word-break: break-word;
+}

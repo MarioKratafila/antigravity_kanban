@@ -1,0 +1,142 @@
+.column {
+  background-color: var(--color-bg-column);
+  border-radius: var(--border-radius-lg);
+  width: 300px;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  max-height: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--color-blue-primary);
+}
+
+.titleInput {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-dark-navy);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--border-radius-sm);
+  padding: 4px 8px;
+  width: 100%;
+  transition: all var(--transition-fast);
+}
+
+.titleInput:focus, .titleInput:hover {
+  background-color: var(--color-bg-card);
+  border-color: var(--color-blue-primary);
+  outline: none;
+}
+
+.cardList {
+  flex-grow: 1;
+  overflow-y: auto;
+  min-height: 100px;
+  padding-right: 4px;
+}
+
+/* Scrollbar styles for card list */
+.cardList::-webkit-scrollbar {
+  width: 6px;
+}
+.cardList::-webkit-scrollbar-track {
+  background: transparent;
+}
+.cardList::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.cardList::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.addForm {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--color-bg-card);
+  padding: 12px;
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.addInput, .addTextarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  font-size: 0.875rem;
+}
+
+.addInput:focus, .addTextarea:focus {
+  outline: none;
+  border-color: var(--color-blue-primary);
+  box-shadow: 0 0 0 2px rgba(32, 157, 215, 0.2);
+}
+
+.addTextarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.cancelBtn {
+  padding: 6px 12px;
+  color: var(--color-gray-text);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.cancelBtn:hover {
+  color: var(--color-dark-navy);
+}
+
+.submitBtn {
+  background-color: var(--color-purple-secondary);
+  color: white;
+  padding: 6px 12px;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-sm);
+}
+
+.submitBtn:hover {
+  background-color: #5d2d73;
+  box-shadow: var(--shadow-md);
+}
+
+.addCardBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 8px;
+  width: 100%;
+  color: var(--color-gray-text);
+  font-weight: 500;
+  border-radius: var(--border-radius-md);
+  transition: all var(--transition-fast);
+}
+
+.addCardBtn:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--color-dark-navy);
+}
